@@ -29,7 +29,7 @@ def process_video():
 
         return jsonify({
             "status": "success",
-            "message": "Clip created successfully",
+            "message": "Command was executed successfully",
             "output_path": output_file
         }), 200
 
